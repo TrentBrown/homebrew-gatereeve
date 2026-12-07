@@ -1,8 +1,8 @@
 cask "gatereeve" do
-  version "0.1.0-rc.42"
-  sha256 "10b4ac1d6bb2d67cca2237f1ffa728383d6152f14ec8a68aa015d0dbf1025ff9"
+  version "0.1.0-rc.44"
+  sha256 "6207c6c06d9b5053e28e6eedd21961c17d2566505f2ad4e9f5b8e58e64a8e8a6"
 
-  url "https://github.com/TrentBrown/gatereeve/releases/download/v0.1.0-rc.42/GateReeve-0.1.0-rc.42-macos-universal.dmg"
+  url "https://github.com/TrentBrown/gatereeve/releases/download/v0.1.0-rc.44/GateReeve-0.1.0-rc.44-macos-universal.dmg"
   name "GateReeve"
   desc "Visual companion for governed agentic development workflows"
   homepage "https://gatereeve.pages.dev/"
